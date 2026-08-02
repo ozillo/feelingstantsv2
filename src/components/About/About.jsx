@@ -9,7 +9,6 @@ gsap.registerPlugin(ScrollTrigger);
 const About = () => {
   const manifestoRef = useRef();
   const bioRef = useRef();
-  const photoRef = useRef();
   const contactRef = useRef();
 
   useEffect(() => {
@@ -31,24 +30,6 @@ const About = () => {
         ease: 'power2.out',
         scrollTrigger: {
           trigger: manifestoRef.current,
-          start: 'top 80%',
-          toggleActions: 'play none none reverse',
-        },
-      }
-    );
-
-    // Photo reveal
-    gsap.fromTo(
-      photoRef.current,
-      { opacity: 0, scale: 0.95, y: 30 },
-      {
-        opacity: 1,
-        scale: 1,
-        y: 0,
-        duration: 1,
-        ease: 'power3.out',
-        scrollTrigger: {
-          trigger: photoRef.current,
           start: 'top 80%',
           toggleActions: 'play none none reverse',
         },
@@ -126,18 +107,6 @@ const About = () => {
 
       {/* — Sobre mí — */}
       <div className="about__profile">
-        <div className="about__photo-wrap" ref={photoRef}>
-          <div className="about__photo">
-            {/* Reemplaza la URL con la foto de Vanessa con la cámara */}
-            <img
-              src="https://res.cloudinary.com/dw9b8eqmc/image/upload/v1720975766/FEELINGSTANTS/LOGOVANEWEB_rccf7i.png"
-              alt="Vanessa Ruiz — Feelingstants"
-            />
-            <div className="about__photo-overlay" />
-          </div>
-          <div className="about__photo-deco" />
-        </div>
-
         <div className="about__bio">
           <div className="about__section-label">sobre mí</div>
           <h2 className="about__bio-title">Hola, soy Vanessa</h2>

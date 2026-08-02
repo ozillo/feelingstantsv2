@@ -4,6 +4,7 @@ import Intro from './components/Intro/Intro';
 import Hero from './components/Hero/Hero';
 import About from './components/About/About';
 import Gallery from './components/Gallery/Gallery';
+import Footer from './components/Footer/Footer';
 import './styles/main.scss';
 
 function App() {
@@ -24,6 +25,7 @@ function App() {
           <About />
 
           <Gallery />
+          <Footer />
         </main>
       )}
     </>
